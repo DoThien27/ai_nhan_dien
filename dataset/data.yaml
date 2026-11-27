@@ -1,0 +1,25 @@
+# Đường dẫn tới thư mục dataset (có thể để dạng tương đối hoặc tuyệt đối)
+path: ./dataset  # Thư mục gốc chứa dataset
+
+# Đường dẫn tới thư mục ảnh huấn luyện và kiểm tra
+train: images/train  # Tương đối so với biến 'path' ở trên
+val: images/val      # Tương đối so với biến 'path' ở trên
+
+# (Tuỳ chọn) Đường dẫn tới thư mục test
+# test: images/test
+
+# Số lượng các lớp (classes)
+nc: 6
+
+# Danh sách tên các lớp (classes) tương ứng với id từ 0 đến nc-1
+names:
+  0: "apple"
+  1: "banana"
+  2: "grape"
+  3: "orange"
+  4: "pineapple"
+  5: "watermelon"
+
+# LƯU Ý DÀNH CHO BẠN:
+# - Cần đảm bảo số lượng 'nc' bằng với số phần tử trong danh sách 'names'.
+# - Tên lớp nên đặt bằng tiếng Anh không dấu, và khớp với số class_id trong file nhãn (label txt).
