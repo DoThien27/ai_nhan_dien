@@ -37,6 +37,7 @@ Mô hình được cấu hình trong [`dataset/data.yaml`](dataset/data.yaml) đ
 
 ```text
 AI_Fruit_Detection_YOLO/
+├── assets/                     # Hình ảnh biểu đồ và kết quả minh họa cho README
 ├── dataset/
 │   ├── data.yaml               # Khai báo đường dẫn và 6 lớp trái cây
 │   ├── images/
@@ -146,6 +147,15 @@ Một lần chạy thử nghiệm hiện có trong `runs/fruit_detection/` (hu�
 - **mAP@50-95**: `0.253`
 
 *(Khuyến nghị tăng số epochs lên 30–50+ trên GPU để mô hình đạt độ chính xác cao hơn.)*
+
+### Biểu đồ quá trình huấn luyện (Loss & Metrics)
+![Biểu đồ kết quả huấn luyện YOLOv8n](assets/results.png)
+
+### Ma trận nhầm lẫn chuẩn hóa (Confusion Matrix)
+![Ma trận nhầm lẫn chuẩn hóa 6 lớp trái cây](assets/confusion_matrix.png)
+
+### Ảnh minh họa dự đoán trên tập kiểm tra (Validation)
+![Kết quả dự đoán mẫu trên tập kiểm tra](assets/val_predictions.jpg)
 
 ---
 
